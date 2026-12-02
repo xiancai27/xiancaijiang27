@@ -30,5 +30,5 @@
 ---      
 ## 📫 How to reach me
 <ul>
-  <li>💬 微信：xiancaijiang27</li>
+  <li>💬 邮箱：mossforst21@gmail.com</li>
   </ul>
